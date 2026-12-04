@@ -9,7 +9,7 @@
     "use strict";
 
     var PREFIX = "[SIDECHAIN]";
-    var VERSION = "0.1.3";
+    var VERSION = "0.1.4";
     var FAST = 0.033;              // seconds between polls of ammo / health / speed / hits
     var SLOW_EVERY = 4;            // the rest every Nth poll (~130 ms)
     var MISSING_RETRY_MS = 1000;   // throttle FindChildTraverse for panels that aren't there yet

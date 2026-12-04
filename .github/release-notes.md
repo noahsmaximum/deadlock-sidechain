@@ -7,6 +7,11 @@
 
 Settings live in `%APPDATA%\Sidechain`. If Spotify ever stays silent after a crash: Windows Settings → System → Sound → Volume mixer → Spotify → output device → Default.
 
+## What's new in 0.3.1
+
+- **Hook addon updated for the Dec 4 Deadlock patch** (hook v0.1.4): the top bar now matches the game's again (rejuvenator timers and tooltips)
+- Update it from **Setup → Connection → Game data → Update addon** with Deadlock closed, or add the new `sidechain-hook.vpk` from this page in Mod Manager
+
 ## What's new in 0.3.0
 
 - **Deadlock look**: the settings window now looks like Deadlock's own menus, using the game's fonts straight from your Deadlock install (Windows fonts stand in without it). Nothing of Valve's is shipped
