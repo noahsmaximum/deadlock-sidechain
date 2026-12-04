@@ -1,14 +1,14 @@
 <#
     Sidechain hook addon - build.
 
-    Pipeline (CSDK 12):  addon/ -> CSDK content/ -> resourcecompiler -> CSDKCfgVPK -> dist\sidechain-hook.vpk
+    Pipeline (CSDK 13):  addon/ -> CSDK content/ -> resourcecompiler -> CSDKCfgVPK -> dist\sidechain-hook.vpk
     Install the VPK with Deadlock Mod Manager as a local mod (it handles pak numbering).
 
     Usage:
         .\build_addon.ps1          # sync + compile + pack (safe while the game is running)
         .\build_addon.ps1 -Deploy  # ...and overwrite every installed copy (Mod Manager profiles). GAME MUST BE CLOSED.
 
-    Needs the Deadlock CSDK: -CsdkRoot, else $env:CSDK_ROOT, else a Reduced_CSDK_12 folder next to this repo.
+    Needs the Deadlock CSDK: -CsdkRoot, else $env:CSDK_ROOT, else a Reduced_CSDK_13 folder next to this repo.
     -Deploy finds the game's addons folder through Steam (override: -Addons or $env:DEADLOCK_ADDONS).
 
     Footguns (from the cinema-cam / boss-rush builds):
@@ -25,7 +25,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-if (-not $CsdkRoot) { $CsdkRoot = Join-Path (Split-Path $PSScriptRoot -Parent) "Reduced_CSDK_12" }
+if (-not $CsdkRoot) { $CsdkRoot = Join-Path (Split-Path $PSScriptRoot -Parent) "Reduced_CSDK_13" }
 
 # <library>\steamapps\common\Deadlock\game\citadel\addons, via Steam's registry key + libraryfolders.vdf
 function Find-DeadlockAddons {

@@ -7,6 +7,12 @@
 
 Settings live in `%APPDATA%\Sidechain`. If Spotify ever stays silent after a crash: Windows Settings → System → Sound → Volume mixer → Spotify → output device → Default.
 
+## What's new in 0.3.0
+
+- **Deadlock look**: the settings window now looks like Deadlock's own menus, using the game's fonts straight from your Deadlock install (Windows fonts stand in without it). Nothing of Valve's is shipped
+- New colors, panels, tab highlights, sliders and meters throughout; same layout and settings as 0.2.0
+- Your settings carry over unchanged
+
 ## What's new in 0.2.0
 
 - **Kill streak**: each kill since your last death adds energy (+5% per kill, up to 25%). Dying ends the streak. Adjust it on **Sound → What builds energy**
